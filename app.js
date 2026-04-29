@@ -36,4 +36,4 @@ window.addEventListener('DOMContentLoaded', () =>{
     cambiarCita();
     botonClick.addEventListener('click', cambiarCita);    
 });
-// cambio
+// cambi
